@@ -1,8 +1,8 @@
-# PSLIB – Empirical Project Database for Dynamic Scheduling
+# DSLIB – Empirical Project Database for Dynamic Scheduling
 
-PSLIB is an empirical project database for **baseline scheduling, risk analysis, and project control** within the Dynamic Scheduling (DS) framework.
+DSLIB is an empirical project database for **baseline scheduling, risk analysis, and project control** within the Dynamic Scheduling (DS) framework.
 
-**Last update:** December 2026 (v4.0)
+**Last update:** December 2026 (v4.1)
 
 ---
 
@@ -15,7 +15,7 @@ This dataset was originally presented in the following paper, which should be ci
 
 At the time of publication (2015), the database contained **52 projects**. Since then, the dataset has been substantially expanded.
 
-The updated version (December 2024) contains **203 projects**, while the current release contains **231 projects**.
+The updated version (December 2024) contains **203 projects**, while the current release contains **235 projects**.
 
 A detailed description and analysis of the expanded dataset can be found in the following books:
 
@@ -28,7 +28,7 @@ Users are strongly encouraged to also reference these books when the extended da
 
 ## Problem Overview
 
-PSLIB is an abbreviation for **“Dynamic Scheduling Library” (DSLIB)**.
+DSLIB is an abbreviation for **“Dynamic Scheduling Library”**.
 
 The **Dynamic Scheduling (DS) framework** integrates:
 
@@ -68,13 +68,13 @@ The DSLIB repository contains the following materials:
 
 Versions follow the format **vX.Y**:
 
-- **X** = major update when new projects are added or the library is restructured
-- **Y** = minor update when only the MS Excel file is updated or an existing project is corrected
+- **X** = major update when the file format or the structure of the library changes, in step with the ProTrack version (DSLIB 4.x uses the ProTrack 4.0 format)
+- **Y** = minor update when new projects are added, an existing project is corrected or only the MS Excel file is updated
 (reset to 0 when X increases)
 
 **Note:** When a new release is published, the previous release is removed, except DSLIB v3.4, which is kept for users of ProTrack 3. Please always use the latest version.
 
-**Last update:** v4.0 (December 2026): all project files have been checked and corrected with ProTrack 4.0, the files are now available in the ProTrack 4.0 format (.p4x), every project has a project card in a new layout, and the analysis sheet has been recalculated. Find details about the updates in the *Updates* sheet of the accompanying Excel file.
+**Last update:** v4.1 (December 2026): four new projects (C2026-01 to C2026-04) have been added, each with its ProTrack file, Excel file and project card, and the analysis sheet has a new sector (Business services). v4.0 (December 2026): all project files have been checked and corrected with ProTrack 4.0, the files are now available in the ProTrack 4.0 format (.p4x), every project has a project card in a new layout, and the analysis sheet has been recalculated. Find details about the updates in the *Updates* sheet of the accompanying Excel file.
 
 Download the latest version here: 
 https://github.com/mariovanhoucke/DSLIB-Dynamic-Scheduling-Empirical-Project-Library/releases/latest
